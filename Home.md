@@ -1,1 +1,1 @@
-Welcome to the frontend-videa-video-sharing wiki!
+Welcome to the Wiki for the Frontend of Videa!
